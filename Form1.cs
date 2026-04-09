@@ -134,41 +134,9 @@ namespace Tic_Tac_Toe_Game
             WinnerPlayer();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void button_Click(object sender, EventArgs e)
         {
-            ChangedImageButton(button1);
-        }
-        private void button2_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button2);
-        }
-        private void button3_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button3);
-        }
-        private void button4_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button4);
-        }
-        private void button5_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button5);
-        }
-        private void button6_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button6);
-        }
-        private void button7_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button7);
-        }
-        private void button8_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button8);
-        }
-        private void button9_Click(object sender, EventArgs e)
-        {
-            ChangedImageButton(button9);
+            ChangedImageButton((Button)sender);
         }
 
         private void btnRestartGame_Click(object sender, EventArgs e)
